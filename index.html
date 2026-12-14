@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Малышка, я тебя люблю ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+    <!-- Стартовый экран в точности в стиле главного -->
+    <div class="start-screen" id="start-screen">
+        <div class="stage start-stage">
+            <div class="pill-badge">
+                <span class="pulse-dot"></span>
+                <span>ЛИЧНОЕ ПОСЛАНИЕ • ТОЛЬКО ДЛЯ ТЕБЯ</span>
+            </div>
+
+            <h1 class="hero-title start-title">
+                У меня есть кое-что для тебя ✨
+            </h1>
+
+            <p class="hero-subtitle">
+                Нажми на кнопку ниже, чтобы развернуть на весь экран и увидеть сюрприз.
+            </p>
+
+            <button class="btn-glow start-btn-main" id="start-btn">Открыть ❤️‍🔥</button>
+        </div>
+    </div>
+
+
+
+    <canvas id="space-canvas"></canvas>
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <div class="noise-overlay"></div>
+
+    <main class="stage hidden" id="main-stage">
+        <div class="pill-badge">
+            <span class="pulse-dot"></span>
+            <span>С 1 НОЯБРЯ 2026 • НАША ИСТОРИЯ</span>
+        </div>
+
+        <h1 class="hero-title">
+            <span id="type-text"></span><span class="cursor"></span>
+        </h1>
+
+        <p class="hero-subtitle">
+            Ты превратила обычные дни в самое ценное время моей жизни. Рядом с тобой весь мир становится тише, теплее и ярче.
+        </p>
+
+        <div class="glass-timer">
+            <div class="timer-item"><strong id="d">00</strong><span>дней</span></div>
+            <div class="timer-divider"></div>
+            <div class="timer-item"><strong id="h">00</strong><span>часов</span></div>
+            <div class="timer-divider"></div>
+            <div class="timer-item"><strong id="m">00</strong><span>минут</span></div>
+            <div class="timer-divider"></div>
+            <div class="timer-item"><strong id="s">00</strong><span>секунд</span></div>
+        </div>
+
+        <!-- Аккуратный блок с кнопками + голосовой плеер -->
+        <div class="controls-area">
+            <div class="voice-card" id="voice-btn">
+                <div class="voice-play-circle" id="voice-icon">▶</div>
+                <div class="voice-info">
+                    <span class="voice-title" id="voice-text">Голосовое для тебя</span>
+                    <div class="voice-wave" id="voice-wave">
+                        <span></span><span></span><span></span><span></span><span></span>
+                        <span></span><span></span><span></span><span></span><span></span>
+                        <span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                </div>
+                <span class="voice-badge">MP3</span>
+            </div>
+
+            <div class="btn-row">
+                <button class="btn-glow" id="love-btn">Отправить тепло ❤️‍🔥</button>
+                <button class="btn-outline" id="letter-btn">Письмо 💌</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Модальное окно письма -->
+    <div class="modal-backdrop hidden" id="modal">
+        <div class="letter-modal">
+            <button class="modal-close" id="close-modal">✕</button>
+            <div class="letter-tag">ЛИЧНО В РУКИ</div>
+            <h2>Моей самой любимой девочке 💖</h2>
+            <p>С того самого дня, 1 ноября, всё в моей жизни стало по-другому. Ты научила меня радоваться простым мелочам и ценить каждую минуту.</p>
+            <p>Знай, что в любой момент, где бы мы ни были, моё сердце всегда рядом с тобой. Безумно люблю тебя, малышка!</p>
+            <div class="letter-footer">Навсегда твой ❤️</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="voice.js"></script>
+</body>
+</html>
